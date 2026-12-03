@@ -383,5 +383,10 @@
     "subProfessionId": "dispatcher",
     "subProfessionName": "dispatcher",
     "subProfessionCatagory": 77
+  },
+  {
+    "subProfessionId": "mechanizedrifleman",
+    "subProfessionName": "mechanizedrifleman",
+    "subProfessionCatagory": 78
   }
 ]

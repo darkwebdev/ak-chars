@@ -2968,11 +2968,25 @@
     "subProfessionId": "funnel"
   },
   {
+    "id": "char_4241_renatu",
+    "name": "Renature",
+    "rarity": "TIER_5",
+    "profession": "MEDIC",
+    "subProfessionId": "incantationmedic"
+  },
+  {
     "id": "char_4169_caledo",
     "name": "Caleido",
     "rarity": "TIER_5",
     "profession": "TANK",
     "subProfessionId": "primprotector"
+  },
+  {
+    "id": "char_4240_roland",
+    "name": "Roland",
+    "rarity": "TIER_5",
+    "profession": "SNIPER",
+    "subProfessionId": "mechanizedrifleman"
   },
   {
     "id": "char_393_toledo",
@@ -3015,6 +3029,13 @@
     "rarity": "TIER_6",
     "profession": "CASTER",
     "subProfessionId": "blastcaster"
+  },
+  {
+    "id": "char_4152_morphs",
+    "name": "Morpheus",
+    "rarity": "TIER_6",
+    "profession": "CASTER",
+    "subProfessionId": "soulcaster"
   },
   {
     "id": "char_4246_dminon",
