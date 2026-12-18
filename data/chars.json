@@ -1848,6 +1848,13 @@
     "subProfessionId": "ritualist"
   },
   {
+    "id": "char_4234_pedro",
+    "name": "Pedro",
+    "rarity": "TIER_5",
+    "profession": "SUPPORT",
+    "subProfessionId": "supportiveranger"
+  },
+  {
     "id": "char_215_mantic",
     "name": "Manticore",
     "rarity": "TIER_5",
@@ -2144,6 +2151,13 @@
   {
     "id": "char_134_ifrit",
     "name": "Ifrit",
+    "rarity": "TIER_6",
+    "profession": "CASTER",
+    "subProfessionId": "blastcaster"
+  },
+  {
+    "id": "char_4229_aphris",
+    "name": "Aphrissa",
     "rarity": "TIER_6",
     "profession": "CASTER",
     "subProfessionId": "blastcaster"
@@ -3003,13 +3017,6 @@
     "subProfessionId": "supportiveranger"
   },
   {
-    "id": "char_4234_pedro",
-    "name": "Pedro",
-    "rarity": "TIER_5",
-    "profession": "SUPPORT",
-    "subProfessionId": "supportiveranger"
-  },
-  {
     "id": "char_4244_tocka",
     "name": "Тоска",
     "rarity": "TIER_6",
@@ -3022,13 +3029,6 @@
     "rarity": "TIER_5",
     "profession": "SPECIAL",
     "subProfessionId": "alchemist"
-  },
-  {
-    "id": "char_4229_aphris",
-    "name": "Aphrissa",
-    "rarity": "TIER_6",
-    "profession": "CASTER",
-    "subProfessionId": "blastcaster"
   },
   {
     "id": "char_4152_morphs",
