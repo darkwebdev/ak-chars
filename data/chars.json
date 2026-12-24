@@ -2660,6 +2660,13 @@
     "subProfessionId": "shotprotector"
   },
   {
+    "id": "char_4230_mcnist",
+    "name": "Mechanist",
+    "rarity": "TIER_6",
+    "profession": "TANK",
+    "subProfessionId": "shotprotector"
+  },
+  {
     "id": "char_2026_yu",
     "name": "Yu",
     "rarity": "TIER_6",
@@ -3057,13 +3064,6 @@
     "rarity": "TIER_6",
     "profession": "SPECIAL",
     "subProfessionId": "skywalker"
-  },
-  {
-    "id": "char_4230_mcnist",
-    "name": "Mechanist",
-    "rarity": "TIER_6",
-    "profession": "TANK",
-    "subProfessionId": "shotprotector"
   },
   {
     "id": "char_4235_thumpy",
